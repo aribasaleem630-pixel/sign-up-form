@@ -1,0 +1,50 @@
+
+    body {
+        font-family: Arial, sans-serif;
+        background:white;
+    }
+    .container {
+        width: 90%;
+        max-width: 900px;
+        margin: 30px auto;
+        padding: 20px;
+        border: 1px ;
+        border-radius: 4px;
+    }
+    h2 {
+        background: #0b74c9;
+        color: white;
+        padding: 10px;
+        margin: -20px -20px 20px -20px;
+    }
+    label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+    }
+    input, select, textarea {
+        width: 100%;
+        padding: 8px;
+        margin-top: 5px;
+        border-radius: 3px;
+    }
+    .row {
+        display: flex;
+        gap: 20px;
+    }
+   
+    .gender-box input {
+        width: auto;
+        margin-right: 5px;
+    }
+    .checkbox-row {
+        margin-top: 10px;
+    }
+    button {
+        margin-top: 15px;
+        padding: 8px 15px;
+        border: 1px solid #666;
+        background: #f2f2f2;
+        cursor: pointer;
+        border-radius: 3px;
+    }
